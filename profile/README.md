@@ -78,7 +78,9 @@ The playground is a fully featured in-browser environment powered by WebAssembly
 ### 🌈 Get involved
 
 - Read the [documentation and tutorial](https://www.dolfin.fr/docs): follow Dr. Helen Portbridge as she builds a veterinary clinic ontology from scratch across ten chapters
-- Browse the [examples](https://www.dolfin.fr/examples) (⚠️ coming soon)
+- Browse the examples:
+  - [HR](https://www.dolfin.fr/playground?p=hr)
+  - [Happy paws](https://www.dolfin.fr/playground?p=hpc) from the tutorial 
 - Open an issue or pull request: contributions welcome!
 
 ### 👩‍💻 Quick start
